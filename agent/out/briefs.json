@@ -6,7 +6,7 @@
     "isin": "US03703U1079",
     "nav_price": 91.43890733,
     "nav_updated_at": "2026-11-27T18:00:54Z",
-    "nav_age_seconds": 27492.711089,
+    "nav_age_seconds": 113899.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -16,8 +16,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Anthropic, PBC (ANTc): NAV reference 91.43890733 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:00:54Z (7.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 18339.59938358; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Anthropic, PBC (ANTc): NAV reference 91.43890733 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:00:54Z (31.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 18339.59938358; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "CRCLc",
@@ -26,7 +26,7 @@
     "isin": "US1725731079",
     "nav_price": 49.55,
     "nav_updated_at": "2026-11-27T18:02:12Z",
-    "nav_age_seconds": 27414.711089,
+    "nav_age_seconds": 113821.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -36,8 +36,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Circle Internet Group Inc. (CRCLc): NAV reference 49.55 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:02:12Z (7.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 3326.4313546; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Circle Internet Group Inc. (CRCLc): NAV reference 49.55 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:02:12Z (31.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 3326.4313546; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "TSLAc",
@@ -46,7 +46,7 @@
     "isin": "US88160R1014",
     "nav_price": 398.777,
     "nav_updated_at": "2026-11-27T18:41:08Z",
-    "nav_age_seconds": 25078.711089,
+    "nav_age_seconds": 111485.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -56,8 +56,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Tesla Inc. (TSLAc): NAV reference 398.777 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:41:08Z (7.0h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 6331.40192677; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Tesla Inc. (TSLAc): NAV reference 398.777 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:41:08Z (31.0h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 6331.40192677; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "GOOGLc",
@@ -66,7 +66,7 @@
     "isin": "US02079K3059",
     "nav_price": 276.02905646,
     "nav_updated_at": "2026-11-27T18:02:55Z",
-    "nav_age_seconds": 27371.711089,
+    "nav_age_seconds": 113778.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -83,8 +83,8 @@
     ],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Alphabet Inc. (GOOGLc): NAV reference 276.02905646 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:02:55Z (7.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 38324.89623246; share-to-token multiplier 1.0003771186767842. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Alphabet Inc. (GOOGLc): NAV reference 276.02905646 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:02:55Z (31.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 38324.89623246; share-to-token multiplier 1.0003771186767842. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "SNDKc",
@@ -93,7 +93,7 @@
     "isin": "US80004C2008",
     "nav_price": 680.4,
     "nav_updated_at": "2026-11-27T19:41:41Z",
-    "nav_age_seconds": 21445.711089,
+    "nav_age_seconds": 107852.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -110,8 +110,8 @@
     ],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Sandisk Corporation (SNDKc): NAV reference 680.4 (Chainlink reference value, not a live quote), last updated 2026-11-27T19:41:41Z (6.0h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 3211.03853669; share-to-token multiplier 8. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Sandisk Corporation (SNDKc): NAV reference 680.4 (Chainlink reference value, not a live quote), last updated 2026-11-27T19:41:41Z (30.0h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 3211.03853669; share-to-token multiplier 8. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "MSTRc",
@@ -120,7 +120,7 @@
     "isin": "US5949724083",
     "nav_price": 81.54,
     "nav_updated_at": "2026-11-27T20:02:02Z",
-    "nav_age_seconds": 20224.711089,
+    "nav_age_seconds": 106631.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -130,8 +130,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Strategy Inc. (MSTRc): NAV reference 81.54 (Chainlink reference value, not a live quote), last updated 2026-11-27T20:02:02Z (5.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 22997.97804302; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Strategy Inc. (MSTRc): NAV reference 81.54 (Chainlink reference value, not a live quote), last updated 2026-11-27T20:02:02Z (29.6h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 22997.97804302; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "INTCc",
@@ -140,7 +140,7 @@
     "isin": "US4581401001",
     "nav_price": 56.97005,
     "nav_updated_at": "2026-11-27T18:18:56Z",
-    "nav_age_seconds": 26410.711089,
+    "nav_age_seconds": 112817.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -150,8 +150,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Intel Corporation (INTCc): NAV reference 56.97005 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:18:56Z (7.3h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 2699.93638445; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Intel Corporation (INTCc): NAV reference 56.97005 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:18:56Z (31.3h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 2699.93638445; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "NVDAc",
@@ -160,12 +160,12 @@
     "isin": "US67066G1040",
     "nav_price": 149.61143864,
     "nav_updated_at": "2026-11-27T18:35:16Z",
-    "nav_age_seconds": 25430.711089,
+    "nav_age_seconds": 111837.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
     "nav_max_market_age_seconds": 14400,
-    "total_supply": 72958.85319277,
+    "total_supply": 73030.81448194,
     "multiplier": 1.0005379395763694,
     "corporate_actions": [
       {
@@ -177,8 +177,8 @@
     ],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "NVIDIA Corporation (NVDAc): NAV reference 149.61143864 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:35:16Z (7.1h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 72958.85319277; share-to-token multiplier 1.0005379395763694. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "NVIDIA Corporation (NVDAc): NAV reference 149.61143864 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:35:16Z (31.1h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 73030.81448194; share-to-token multiplier 1.0005379395763694. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "SPCXc",
@@ -187,7 +187,7 @@
     "isin": "US84615Q1031",
     "nav_price": 132.307,
     "nav_updated_at": "2026-11-27T18:57:40Z",
-    "nav_age_seconds": 24086.711089,
+    "nav_age_seconds": 110493.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -197,8 +197,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Space Exploration Technologies Corp. (SPCXc): NAV reference 132.307 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:57:40Z (6.7h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 31003.21302107; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Space Exploration Technologies Corp. (SPCXc): NAV reference 132.307 (Chainlink reference value, not a live quote), last updated 2026-11-27T18:57:40Z (30.7h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 31003.21302107; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "METAc",
@@ -207,7 +207,7 @@
     "isin": "US30303M1027",
     "nav_price": 628.8172561,
     "nav_updated_at": "2026-11-27T17:03:12Z",
-    "nav_age_seconds": 30954.711089,
+    "nav_age_seconds": 117361.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 3408.0,
@@ -224,8 +224,8 @@
     ],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Meta Platforms Inc. (METAc): NAV reference 628.8172561 (Chainlink reference value, not a live quote), last updated 2026-11-27T17:03:12Z (8.6h wall age, 0.9h market-open age, stale=False per nyse-calendar-v1). Token supply 9205.45474404; share-to-token multiplier 1.0003137922895982. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Meta Platforms Inc. (METAc): NAV reference 628.8172561 (Chainlink reference value, not a live quote), last updated 2026-11-27T17:03:12Z (32.6h wall age, 0.9h market-open age, stale=False per nyse-calendar-v1). Token supply 9205.45474404; share-to-token multiplier 1.0003137922895982. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "MSFTc",
@@ -234,7 +234,7 @@
     "isin": "US5949181045",
     "nav_price": 494.9,
     "nav_updated_at": "2026-11-27T19:27:40Z",
-    "nav_age_seconds": 22286.711089,
+    "nav_age_seconds": 108693.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 0.0,
@@ -244,8 +244,8 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Microsoft Corporation (MSFTc): NAV reference 494.9 (Chainlink reference value, not a live quote), last updated 2026-11-27T19:27:40Z (6.2h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 2596.00153801; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Microsoft Corporation (MSFTc): NAV reference 494.9 (Chainlink reference value, not a live quote), last updated 2026-11-27T19:27:40Z (30.2h wall age, 0.0h market-open age, stale=False per nyse-calendar-v1). Token supply 2596.00153801; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "AAPLc",
@@ -254,7 +254,7 @@
     "isin": "US0378331005",
     "nav_price": 358.32871417,
     "nav_updated_at": "2026-11-27T15:17:49Z",
-    "nav_age_seconds": 37277.711089,
+    "nav_age_seconds": 123684.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 9731.0,
@@ -271,8 +271,8 @@
     ],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Apple Inc. (AAPLc): NAV reference 358.32871417 (Chainlink reference value, not a live quote), last updated 2026-11-27T15:17:49Z (10.4h wall age, 2.7h market-open age, stale=False per nyse-calendar-v1). Token supply 5829.25812133; share-to-token multiplier 1.0005003893019802. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Apple Inc. (AAPLc): NAV reference 358.32871417 (Chainlink reference value, not a live quote), last updated 2026-11-27T15:17:49Z (34.4h wall age, 2.7h market-open age, stale=False per nyse-calendar-v1). Token supply 5829.25812133; share-to-token multiplier 1.0005003893019802. Corporate-action signals: multiplier_adjustment. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   },
   {
     "ticker": "AMZNc",
@@ -281,7 +281,7 @@
     "isin": "US0231351067",
     "nav_price": 254.454,
     "nav_updated_at": "2026-11-27T16:04:11Z",
-    "nav_age_seconds": 34495.711089,
+    "nav_age_seconds": 120902.204279,
     "nav_stale": false,
     "nav_freshness_policy": "nyse-calendar-v1",
     "nav_market_age_seconds": 6949.0,
@@ -291,7 +291,7 @@
     "corporate_actions": [],
     "momentum_pct": 0.0,
     "supply_change_pct": 0.0,
-    "brief_text": "Amazon.com Inc. (AMZNc): NAV reference 254.454 (Chainlink reference value, not a live quote), last updated 2026-11-27T16:04:11Z (9.6h wall age, 1.9h market-open age, stale=False per nyse-calendar-v1). Token supply 10207.50295316; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
-    "generated_at": "2026-11-28T01:39:06.711089+00:00"
+    "brief_text": "Amazon.com Inc. (AMZNc): NAV reference 254.454 (Chainlink reference value, not a live quote), last updated 2026-11-27T16:04:11Z (33.6h wall age, 1.9h market-open age, stale=False per nyse-calendar-v1). Token supply 10207.50295316; share-to-token multiplier 1. No corporate-action signals observable in API data. NAV momentum vs previous engine snapshot: +0.00%. Total supply change vs previous snapshot: +0.00%.",
+    "generated_at": "2026-11-29T01:39:13.204279+00:00"
   }
 ]
