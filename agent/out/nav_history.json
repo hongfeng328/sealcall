@@ -1,80 +1,80 @@
 {
   "ANTc": {
-    "nav_price": 93.10670752,
-    "nav_updated_at": "2026-11-30T01:31:19Z",
-    "total_supply": 18116.59938358,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 103.62783558,
+    "nav_updated_at": "2026-12-01T01:30:24Z",
+    "total_supply": 14103.89840303,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "CRCLc": {
-    "nav_price": 49.7068718,
-    "nav_updated_at": "2026-11-30T01:37:43Z",
-    "total_supply": 3481.4313546,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 49.24335938,
+    "nav_updated_at": "2026-12-01T01:12:00Z",
+    "total_supply": 3334.01009001,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "TSLAc": {
-    "nav_price": 405.12463354,
-    "nav_updated_at": "2026-11-30T01:09:31Z",
-    "total_supply": 6340.40192677,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 412.90999999,
+    "nav_updated_at": "2026-11-30T21:02:00Z",
+    "total_supply": 6382.54837462,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "GOOGLc": {
-    "nav_price": 278.20912736,
-    "nav_updated_at": "2026-11-30T01:37:51Z",
-    "total_supply": 38329.89434757,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 293.84077106,
+    "nav_updated_at": "2026-11-30T21:34:32Z",
+    "total_supply": 37385.25059051,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "SNDKc": {
-    "nav_price": 718.82538912,
-    "nav_updated_at": "2026-11-30T01:36:09Z",
-    "total_supply": 3176.03853669,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 712.6269724,
+    "nav_updated_at": "2026-12-01T01:30:26Z",
+    "total_supply": 3009.78853669,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "MSTRc": {
-    "nav_price": 81.60361815,
-    "nav_updated_at": "2026-11-30T01:37:22Z",
-    "total_supply": 23044.97804302,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 82.27135598,
+    "nav_updated_at": "2026-12-01T01:31:11Z",
+    "total_supply": 23644.97804302,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "INTCc": {
-    "nav_price": 58.32629746,
-    "nav_updated_at": "2026-11-30T01:34:52Z",
+    "nav_price": 58.94840085,
+    "nav_updated_at": "2026-12-01T01:32:40Z",
     "total_supply": 2699.93638445,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "NVDAc": {
-    "nav_price": 149.72880565,
-    "nav_updated_at": "2026-11-30T01:35:15Z",
-    "total_supply": 73010.82523497,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 152.11278349,
+    "nav_updated_at": "2026-11-30T23:33:47Z",
+    "total_supply": 73242.70050003,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "SPCXc": {
-    "nav_price": 133.85907918,
-    "nav_updated_at": "2026-11-30T01:28:09Z",
-    "total_supply": 31048.21302107,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 136.82,
+    "nav_updated_at": "2026-11-30T21:16:37Z",
+    "total_supply": 31029.82632997,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "METAc": {
-    "nav_price": 633.78656026,
-    "nav_updated_at": "2026-11-30T01:00:42Z",
-    "total_supply": 9205.45474404,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 633.96186994,
+    "nav_updated_at": "2026-11-30T21:40:24Z",
+    "total_supply": 9157.46980131,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "MSFTc": {
-    "nav_price": 496.2887146,
-    "nav_updated_at": "2026-11-30T01:00:31Z",
-    "total_supply": 2596.00153801,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 486.375,
+    "nav_updated_at": "2026-11-30T23:03:33Z",
+    "total_supply": 2664.00817902,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "AAPLc": {
-    "nav_price": 358.79455315,
-    "nav_updated_at": "2026-11-30T01:00:18Z",
-    "total_supply": 5829.25812133,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 354.89649759,
+    "nav_updated_at": "2026-11-30T17:51:50Z",
+    "total_supply": 6094.12558444,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   },
   "AMZNc": {
-    "nav_price": 257.17351843,
-    "nav_updated_at": "2026-11-30T01:00:44Z",
-    "total_supply": 10050.50295316,
-    "snapshot_at": "2026-11-30T01:39:07.812153+00:00"
+    "nav_price": 260.065,
+    "nav_updated_at": "2026-11-30T23:07:28Z",
+    "total_supply": 9391.50295316,
+    "snapshot_at": "2026-12-01T01:39:01.917817+00:00"
   }
 }
