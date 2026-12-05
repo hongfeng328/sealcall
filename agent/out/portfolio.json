@@ -1,91 +1,99 @@
 {
   "kind": "paper_portfolio_nav_valued",
   "start_cash_usd": 100000.0,
-  "cash_usd": 0.0,
-  "invested_usd": 100000.0,
+  "cash_usd": 0.1,
+  "invested_usd": 99999.9,
   "total_value_usd": 100000.0,
   "holdings": [
     {
       "ticker": "AAPLc",
-      "weight_pct": 10.0,
-      "nav_price": 346.28956793,
-      "nav_updated_at": "2026-12-03T18:12:22Z",
-      "units": 28.877566,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 346.13313969,
+      "nav_updated_at": "2026-12-04T18:49:11Z",
+      "units": 26.264171,
+      "value_usd": 9090.9
     },
     {
       "ticker": "AMZNc",
-      "weight_pct": 10.0,
-      "nav_price": 258.525,
-      "nav_updated_at": "2026-12-03T18:51:14Z",
-      "units": 38.680979,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 252.44,
+      "nav_updated_at": "2026-12-05T00:11:20Z",
+      "units": 36.012122,
+      "value_usd": 9090.9
     },
     {
       "ticker": "ANTc",
-      "weight_pct": 10.0,
-      "nav_price": 122.9176025,
-      "nav_updated_at": "2026-12-04T01:38:19Z",
-      "units": 81.355313,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 125.32,
+      "nav_updated_at": "2026-12-05T00:47:07Z",
+      "units": 72.541494,
+      "value_usd": 9090.9
+    },
+    {
+      "ticker": "GOOGLc",
+      "weight_pct": 9.0909,
+      "nav_price": 282.31642666,
+      "nav_updated_at": "2026-12-04T23:08:05Z",
+      "units": 32.201102,
+      "value_usd": 9090.9
     },
     {
       "ticker": "METAc",
-      "weight_pct": 10.0,
-      "nav_price": 628.05731772,
-      "nav_updated_at": "2026-12-03T19:35:33Z",
-      "units": 15.922114,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 617.80980313,
+      "nav_updated_at": "2026-12-05T00:16:36Z",
+      "units": 14.714723,
+      "value_usd": 9090.9
     },
     {
       "ticker": "MSFTc",
-      "weight_pct": 10.0,
-      "nav_price": 467.2549,
-      "nav_updated_at": "2026-12-03T18:20:34Z",
-      "units": 21.401595,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 447.855,
+      "nav_updated_at": "2026-12-04T23:53:04Z",
+      "units": 20.298757,
+      "value_usd": 9090.9
     },
     {
       "ticker": "MSTRc",
-      "weight_pct": 10.0,
-      "nav_price": 71.83012861,
-      "nav_updated_at": "2026-12-04T01:34:12Z",
-      "units": 139.217348,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 61.105,
+      "nav_updated_at": "2026-12-05T00:59:01Z",
+      "units": 148.775059,
+      "value_usd": 9090.9
     },
     {
       "ticker": "NVDAc",
-      "weight_pct": 10.0,
-      "nav_price": 150.3084785,
-      "nav_updated_at": "2026-12-04T01:08:03Z",
-      "units": 66.529846,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 134.07948788,
+      "nav_updated_at": "2026-12-04T23:01:48Z",
+      "units": 67.802317,
+      "value_usd": 9090.9
     },
     {
       "ticker": "SNDKc",
-      "weight_pct": 10.0,
-      "nav_price": 841.25803408,
-      "nav_updated_at": "2026-12-04T01:37:27Z",
-      "units": 11.886959,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 789.96,
+      "nav_updated_at": "2026-12-05T00:18:44Z",
+      "units": 11.508051,
+      "value_usd": 9090.9
     },
     {
       "ticker": "SPCXc",
-      "weight_pct": 10.0,
-      "nav_price": 138.82398085,
-      "nav_updated_at": "2026-12-04T01:39:44Z",
-      "units": 72.033664,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 130.41,
+      "nav_updated_at": "2026-12-05T00:51:32Z",
+      "units": 69.710145,
+      "value_usd": 9090.9
     },
     {
       "ticker": "TSLAc",
-      "weight_pct": 10.0,
-      "nav_price": 422.577,
-      "nav_updated_at": "2026-12-03T23:11:30Z",
-      "units": 23.664326,
-      "value_usd": 10000.0
+      "weight_pct": 9.0909,
+      "nav_price": 405.884,
+      "nav_updated_at": "2026-12-04T23:10:36Z",
+      "units": 22.397779,
+      "value_usd": 9090.9
     }
   ],
-  "valued_at": "2026-12-04T01:41:45.574083+00:00",
+  "valued_at": "2026-12-05T01:39:06.812969+00:00",
   "note": "Paper only: values are target weights x start cash, marked at the API NAV reference (not an execution price). Total equals start cash at inception by construction; later cycles re-mark holdings at fresh NAVs."
 }
