@@ -94,6 +94,6 @@
       "value_usd": 9090.9
     }
   ],
-  "valued_at": "2026-12-05T01:39:06.812969+00:00",
+  "valued_at": "2026-12-06T01:39:06.831958+00:00",
   "note": "Paper only: values are target weights x start cash, marked at the API NAV reference (not an execution price). Total equals start cash at inception by construction; later cycles re-mark holdings at fresh NAVs."
 }
