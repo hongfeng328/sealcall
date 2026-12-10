@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:38:59.524265+00:00",
+  "generated_at": "2026-12-10T01:39:13.826628+00:00",
   "universe_size": 13,
   "universe": [
     "ANTc",
@@ -17,9 +17,9 @@
     "AMZNc"
   ],
   "views": {
-    "BUY": 11,
-    "HOLD": 1,
-    "AVOID": 1
+    "BUY": 1,
+    "HOLD": 10,
+    "AVOID": 2
   },
   "analyst": "signals-v1",
   "reveal_delay_seconds": 3600,
